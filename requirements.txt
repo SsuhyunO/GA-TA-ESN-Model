@@ -1,7 +1,9 @@
-backtesting
-deap
-numpy
-pandas
-scikit-learn
-TA-Lib
-yfinance
+# CPython 3.11.3 (Windows x64) - evaluation and HTML parsing
+backtesting==0.6.6
+bokeh==3.9.2
+deap==1.4.4
+numpy==2.4.6
+pandas==3.0.6
+scikit-learn==1.9.1
+TA-Lib==0.8.1
+yfinance==1.7.0

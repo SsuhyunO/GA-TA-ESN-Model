@@ -489,7 +489,7 @@ def esn_rolling_forward(df: pd.DataFrame, n_splits: int = 5, initial_train_ratio
         print("유효한 데이터 분할이 생성되지 않았습니다.")
         return None, None
 
-    print(f"\n--- 롤링 포워드 교차 검증 시작 ---")
+    print(f"\n--- 확장 윈도우 워크포워드 검증 시작 ---")
     
     for i, (train_df, validation_df, test_df) in enumerate(splits):
         print("\n" + "="*50)
@@ -558,7 +558,7 @@ def esn_rolling_forward(df: pd.DataFrame, n_splits: int = 5, initial_train_ratio
             traceback.print_exc()
 
     print("\n" + "="*50)
-    print("롤링 포워드 교차 검증 최종 결과 (Train/Validation/Test 분리):")
+    print("확장 윈도우 워크포워드 검증 최종 결과 (Train/Validation/Test 분리):")
     if total_returns:
         print(f"총 {len(total_returns)}개 폴드 결과")
         print(f"각 폴드 Return [%] : {[round(r, 2) for r in total_returns]}")

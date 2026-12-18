@@ -18,3 +18,4 @@ htmlcov/
 test_df_backtest_results*.html
 .DS_Store
 Thumbs.db
+runs/
