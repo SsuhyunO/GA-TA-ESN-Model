@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500.0" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Mean return by buy-and-hold outcome</text>
+<line x1="90" y1="301.43" x2="970" y2="301.43" stroke="#94a3b8" stroke-width="1"/>
+<text x="22" y="260.0" transform="rotate(-90 22 260.0)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Return (%)</text>
+<line x1="90" y1="404.29" x2="970" y2="404.29" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="409.29" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-20</text>
+<line x1="90" y1="352.86" x2="970" y2="352.86" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="357.86" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-10</text>
+<line x1="90" y1="301.43" x2="970" y2="301.43" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="306.43" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">0</text>
+<line x1="90" y1="250.00" x2="970" y2="250.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="255.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">10</text>
+<line x1="90" y1="198.57" x2="970" y2="198.57" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="203.57" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">20</text>
+<line x1="90" y1="147.14" x2="970" y2="147.14" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="152.14" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">30</text>
+<line x1="90" y1="95.71" x2="970" y2="95.71" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="100.71" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">40</text>
+<rect x="238.00" y="299.01" width="44.00" height="2.42" rx="3" fill="#087f78"/>
+<text x="260.00" y="291.01" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">0.47</text>
+<rect x="286.00" y="301.43" width="44.00" height="11.04" rx="3" fill="#5269ad"/>
+<text x="308.00" y="329.47" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">-2.15</text>
+<rect x="334.00" y="301.43" width="44.00" height="65.63" rx="3" fill="#cb7821"/>
+<text x="356.00" y="384.06" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">-12.76</text>
+<text x="310.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">Buy &amp; Hold &lt; 0  (n = 14)</text>
+<rect x="678.00" y="255.75" width="44.00" height="45.68" rx="3" fill="#087f78"/>
+<text x="700.00" y="247.75" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">8.88</text>
+<rect x="726.00" y="262.06" width="44.00" height="39.37" rx="3" fill="#5269ad"/>
+<text x="748.00" y="254.06" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">7.66</text>
+<rect x="774.00" y="137.16" width="44.00" height="164.27" rx="3" fill="#cb7821"/>
+<text x="796.00" y="129.16" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">31.94</text>
+<text x="750.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">Buy &amp; Hold &gt; 0  (n = 36)</text>
+<rect x="294.0" y="486" width="14" height="14" rx="2" fill="#087f78"/>
+<text x="315.0" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">GA-TA-ESN</text>
+<rect x="449.0" y="486" width="14" height="14" rx="2" fill="#5269ad"/>
+<text x="470.0" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">XGBoost</text>
+<rect x="604.0" y="486" width="14" height="14" rx="2" fill="#cb7821"/>
+<text x="625.0" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">Buy &amp; Hold</text>
+</svg>

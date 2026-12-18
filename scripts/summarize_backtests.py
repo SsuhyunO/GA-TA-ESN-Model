@@ -8,6 +8,7 @@ import csv
 import gzip
 import html
 import json
+import math
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -218,9 +219,11 @@ def svg_bar_chart(path: Path, title: str, labels, series, colors, y_label: str):
     plot_height = height - top - bottom
     all_values = [value for values in series.values() for value in values] + [0]
     minimum, maximum = min(all_values), max(all_values)
-    padding = max((maximum - minimum) * 0.12, 1.0)
-    minimum -= padding
-    maximum += padding
+    target = (maximum - minimum) / 6 or 1
+    base = 10 ** math.floor(math.log10(target))
+    step = next(k * base for k in (1, 2, 2.5, 5, 10) if k * base >= target)
+    minimum = math.floor(minimum / step) * step - 0.5 * step
+    maximum = math.ceil(maximum / step) * step + 0.5 * step
 
     def y(value):
         return top + (maximum - value) / (maximum - minimum) * plot_height
@@ -238,13 +241,15 @@ def svg_bar_chart(path: Path, title: str, labels, series, colors, y_label: str):
         f'<text x="22" y="{height/2}" transform="rotate(-90 22 {height/2})" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">{html.escape(y_label)}</text>',
     ]
 
-    for tick in np.linspace(minimum, maximum, 6):
+    for tick in np.arange(minimum + 0.5 * step, maximum, step):
+        if abs(tick) < step * 1e-8:
+            tick = 0
         tick_y = y(tick)
         parts.append(
             f'<line x1="{left}" y1="{tick_y:.2f}" x2="{width-right}" y2="{tick_y:.2f}" stroke="#e2e8f0" stroke-width="1"/>'
         )
         parts.append(
-            f'<text x="{left-12}" y="{tick_y+5:.2f}" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">{tick:.1f}</text>'
+            f'<text x="{left-12}" y="{tick_y+5:.2f}" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">{tick:g}</text>'
         )
 
     for group_index, label in enumerate(labels):
@@ -259,19 +264,21 @@ def svg_bar_chart(path: Path, title: str, labels, series, colors, y_label: str):
             parts.append(
                 f'<rect x="{x:.2f}" y="{rect_y:.2f}" width="{bar_width-4:.2f}" height="{rect_height:.2f}" rx="3" fill="{colors[name]}"/>'
             )
-            text_y = value_y - 7 if value >= 0 else value_y + 16
+            if bar_width < 34:
+                continue
+            text_y = value_y - 8 if value >= 0 else value_y + 17
             parts.append(
-                f'<text x="{x+(bar_width-4)/2:.2f}" y="{text_y:.2f}" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#334155">{value:.1f}</text>'
+                f'<text x="{x+(bar_width-4)/2:.2f}" y="{text_y:.2f}" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">{value:.2f}</text>'
             )
         parts.append(
-            f'<text x="{center:.2f}" y="{height-bottom+28}" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">{html.escape(label)}</text>'
+            f'<text x="{center:.2f}" y="{height-bottom+28}" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">{html.escape(label)}</text>'
         )
 
-    legend_x = width - right - 185 * len(names)
+    legend_x = (width - 155 * (len(names) - 1) - 102) / 2
     for index, name in enumerate(names):
-        x = legend_x + index * 185
+        x = legend_x + index * 155
         parts.append(f'<rect x="{x}" y="{height-34}" width="14" height="14" rx="2" fill="{colors[name]}"/>')
-        parts.append(f'<text x="{x+21}" y="{height-22}" font-family="Arial, sans-serif" font-size="13" fill="#334155">{html.escape(name)}</text>')
+        parts.append(f'<text x="{x+21}" y="{height-22}" font-family="Arial, sans-serif" font-size="15" fill="#334155">{html.escape(name)}</text>')
 
     parts.append("</svg>")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -280,13 +287,16 @@ def svg_bar_chart(path: Path, title: str, labels, series, colors, y_label: str):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("results_dir", nargs="?", default="results")
+    parser.add_argument("results_dir", help="예: runs/run01 (종목별 backtests 폴더의 상위 경로)")
     parser.add_argument(
         "--replay-missing", action="store_true",
         help="자산 곡선이 없는 기존 일봉 HTML에 저장된 신호를 원래 매매 조건으로 재실행",
     )
     args = parser.parse_args()
     results_dir = Path(args.results_dir).resolve()
+    published = Path(__file__).resolve().parents[1] / "results"
+    if results_dir in (published, published / "capstone"):
+        parser.error("공개 자료와 별도로 runs/run01 같은 실험 폴더를 지정하세요.")
 
     all_rows = []
     ticker_summaries = {}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500.0" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Mean maximum drawdown per test window</text>
+<line x1="90" y1="106.00" x2="970" y2="106.00" stroke="#94a3b8" stroke-width="1"/>
+<text x="22" y="260.0" transform="rotate(-90 22 260.0)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Maximum drawdown (%)</text>
+<line x1="90" y1="394.00" x2="970" y2="394.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="399.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-40</text>
+<line x1="90" y1="322.00" x2="970" y2="322.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="327.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-30</text>
+<line x1="90" y1="250.00" x2="970" y2="250.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="255.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-20</text>
+<line x1="90" y1="178.00" x2="970" y2="178.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="183.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-10</text>
+<line x1="90" y1="106.00" x2="970" y2="106.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="111.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">0</text>
+<rect x="103.20" y="106.00" width="26.80" height="55.88" rx="3" fill="#087f78"/>
+<rect x="134.00" y="106.00" width="26.80" height="42.87" rx="3" fill="#5269ad"/>
+<text x="134.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">AAPL</text>
+<rect x="191.20" y="106.00" width="26.80" height="140.43" rx="3" fill="#087f78"/>
+<rect x="222.00" y="106.00" width="26.80" height="116.35" rx="3" fill="#5269ad"/>
+<text x="222.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">AMD</text>
+<rect x="279.20" y="106.00" width="26.80" height="50.30" rx="3" fill="#087f78"/>
+<rect x="310.00" y="106.00" width="26.80" height="44.84" rx="3" fill="#5269ad"/>
+<text x="310.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">CAT</text>
+<rect x="367.20" y="106.00" width="26.80" height="28.48" rx="3" fill="#087f78"/>
+<rect x="398.00" y="106.00" width="26.80" height="34.96" rx="3" fill="#5269ad"/>
+<text x="398.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">JNJ</text>
+<rect x="455.20" y="106.00" width="26.80" height="75.02" rx="3" fill="#087f78"/>
+<rect x="486.00" y="106.00" width="26.80" height="85.22" rx="3" fill="#5269ad"/>
+<text x="486.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">JPM</text>
+<rect x="543.20" y="106.00" width="26.80" height="23.78" rx="3" fill="#087f78"/>
+<rect x="574.00" y="106.00" width="26.80" height="10.58" rx="3" fill="#5269ad"/>
+<text x="574.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">KO</text>
+<rect x="631.20" y="106.00" width="26.80" height="110.58" rx="3" fill="#087f78"/>
+<rect x="662.00" y="106.00" width="26.80" height="75.63" rx="3" fill="#5269ad"/>
+<text x="662.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">MU</text>
+<rect x="719.20" y="106.00" width="26.80" height="64.47" rx="3" fill="#087f78"/>
+<rect x="750.00" y="106.00" width="26.80" height="89.45" rx="3" fill="#5269ad"/>
+<text x="750.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">NKE</text>
+<rect x="807.20" y="106.00" width="26.80" height="250.11" rx="3" fill="#087f78"/>
+<rect x="838.00" y="106.00" width="26.80" height="174.76" rx="3" fill="#5269ad"/>
+<text x="838.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">TSLA</text>
+<rect x="895.20" y="106.00" width="26.80" height="86.70" rx="3" fill="#087f78"/>
+<rect x="926.00" y="106.00" width="26.80" height="36.13" rx="3" fill="#5269ad"/>
+<text x="926.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">XOM</text>
+<rect x="371.5" y="486" width="14" height="14" rx="2" fill="#087f78"/>
+<text x="392.5" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">GA-TA-ESN</text>
+<rect x="526.5" y="486" width="14" height="14" rx="2" fill="#5269ad"/>
+<text x="547.5" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">XGBoost</text>
+</svg>

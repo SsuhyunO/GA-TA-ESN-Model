@@ -1,0 +1,30 @@
+{
+  "overall": {
+    "fold_count": 50,
+    "esn_mean_return_pct": 6.527,
+    "xgboost_mean_return_pct": 4.9106,
+    "buy_hold_mean_return_pct": 19.424,
+    "esn_positive": 37,
+    "esn_above_buy_hold": 18
+  },
+  "buy_hold_negative": {
+    "fold_count": 14,
+    "esn_mean_return_pct": 0.47,
+    "xgboost_mean_return_pct": -2.1471,
+    "buy_hold_mean_return_pct": -12.7614,
+    "esn_positive": 5,
+    "esn_above_buy_hold": 14
+  },
+  "buy_hold_positive": {
+    "fold_count": 36,
+    "esn_mean_return_pct": 8.8825,
+    "xgboost_mean_return_pct": 7.6553,
+    "buy_hold_mean_return_pct": 31.9406,
+    "esn_positive": 32,
+    "esn_above_buy_hold": 4
+  },
+  "mean_of_ticker_mdd_pct": {
+    "esn": -12.30201,
+    "xgboost": -9.87211
+  }
+}

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500.0" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Mean return per test window</text>
+<line x1="90" y1="322.00" x2="970" y2="322.00" stroke="#94a3b8" stroke-width="1"/>
+<text x="22" y="260.0" transform="rotate(-90 22 260.0)" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">Return (%)</text>
+<line x1="90" y1="394.00" x2="970" y2="394.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="399.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">-10</text>
+<line x1="90" y1="322.00" x2="970" y2="322.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="327.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">0</text>
+<line x1="90" y1="250.00" x2="970" y2="250.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="255.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">10</text>
+<line x1="90" y1="178.00" x2="970" y2="178.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="183.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">20</text>
+<line x1="90" y1="106.00" x2="970" y2="106.00" stroke="#e2e8f0" stroke-width="1"/>
+<text x="78" y="111.00" text-anchor="end" font-family="Arial, sans-serif" font-size="12" fill="#64748b">30</text>
+<rect x="103.20" y="269.67" width="16.53" height="52.33" rx="3" fill="#087f78"/>
+<rect x="123.73" y="268.92" width="16.53" height="53.08" rx="3" fill="#5269ad"/>
+<rect x="144.27" y="177.73" width="16.53" height="144.27" rx="3" fill="#cb7821"/>
+<text x="134.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">AAPL</text>
+<rect x="191.20" y="264.96" width="16.53" height="57.04" rx="3" fill="#087f78"/>
+<rect x="211.73" y="224.56" width="16.53" height="97.44" rx="3" fill="#5269ad"/>
+<rect x="232.27" y="124.00" width="16.53" height="198.00" rx="3" fill="#cb7821"/>
+<text x="222.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">AMD</text>
+<rect x="279.20" y="272.49" width="16.53" height="49.51" rx="3" fill="#087f78"/>
+<rect x="299.73" y="280.54" width="16.53" height="41.46" rx="3" fill="#5269ad"/>
+<rect x="320.27" y="121.08" width="16.53" height="200.92" rx="3" fill="#cb7821"/>
+<text x="310.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">CAT</text>
+<rect x="367.20" y="319.61" width="16.53" height="2.39" rx="3" fill="#087f78"/>
+<rect x="387.73" y="316.99" width="16.53" height="5.01" rx="3" fill="#5269ad"/>
+<rect x="408.27" y="307.05" width="16.53" height="14.95" rx="3" fill="#cb7821"/>
+<text x="398.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">JNJ</text>
+<rect x="455.20" y="282.13" width="16.53" height="39.87" rx="3" fill="#087f78"/>
+<rect x="475.73" y="247.85" width="16.53" height="74.15" rx="3" fill="#5269ad"/>
+<rect x="496.27" y="115.55" width="16.53" height="206.45" rx="3" fill="#cb7821"/>
+<text x="486.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">JPM</text>
+<rect x="543.20" y="296.44" width="16.53" height="25.56" rx="3" fill="#087f78"/>
+<rect x="563.73" y="318.28" width="16.53" height="3.72" rx="3" fill="#5269ad"/>
+<rect x="584.27" y="254.84" width="16.53" height="67.16" rx="3" fill="#cb7821"/>
+<text x="574.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">KO</text>
+<rect x="631.20" y="234.98" width="16.53" height="87.02" rx="3" fill="#087f78"/>
+<rect x="651.73" y="297.39" width="16.53" height="24.61" rx="3" fill="#5269ad"/>
+<rect x="672.27" y="137.91" width="16.53" height="184.09" rx="3" fill="#cb7821"/>
+<text x="662.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">MU</text>
+<rect x="719.20" y="321.15" width="16.53" height="1.00" rx="3" fill="#087f78"/>
+<rect x="739.73" y="322.00" width="16.53" height="16.49" rx="3" fill="#5269ad"/>
+<rect x="760.27" y="313.81" width="16.53" height="8.19" rx="3" fill="#cb7821"/>
+<text x="750.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">NKE</text>
+<rect x="807.20" y="214.76" width="16.53" height="107.24" rx="3" fill="#087f78"/>
+<rect x="827.73" y="311.57" width="16.53" height="10.43" rx="3" fill="#5269ad"/>
+<rect x="848.27" y="109.07" width="16.53" height="212.93" rx="3" fill="#cb7821"/>
+<text x="838.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">TSLA</text>
+<rect x="895.20" y="273.86" width="16.53" height="48.14" rx="3" fill="#087f78"/>
+<rect x="915.73" y="261.84" width="16.53" height="60.16" rx="3" fill="#5269ad"/>
+<rect x="936.27" y="160.45" width="16.53" height="161.55" rx="3" fill="#cb7821"/>
+<text x="926.00" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">XOM</text>
+<rect x="294.0" y="486" width="14" height="14" rx="2" fill="#087f78"/>
+<text x="315.0" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">GA-TA-ESN</text>
+<rect x="449.0" y="486" width="14" height="14" rx="2" fill="#5269ad"/>
+<text x="470.0" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">XGBoost</text>
+<rect x="604.0" y="486" width="14" height="14" rx="2" fill="#cb7821"/>
+<text x="625.0" y="498" font-family="Arial, sans-serif" font-size="15" fill="#334155">Buy &amp; Hold</text>
+</svg>
