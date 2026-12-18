@@ -1,11 +1,11 @@
 {
   "fold_count": 5,
-  "mean_model_return_pct": 20.2148,
-  "std_model_return_pct": 16.9291,
+  "mean_model_return_pct": 33.2317,
+  "std_model_return_pct": 20.9305,
   "mean_buy_hold_return_pct": 91.316,
-  "mean_excess_return_pct": -71.1012,
-  "mean_max_drawdown_pct": -13.5775,
-  "positive_model_folds": 4,
+  "mean_excess_return_pct": -58.0843,
+  "mean_max_drawdown_pct": -15.6319,
+  "positive_model_folds": 5,
   "outperformed_buy_hold_folds": 1,
   "total_trades": 31,
   "ticker": "NVDA"

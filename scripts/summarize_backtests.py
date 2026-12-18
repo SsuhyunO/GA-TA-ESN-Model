@@ -84,7 +84,30 @@ def percent(value):
     return round(float(value), 4)
 
 
-def extract_fold_metrics(path: Path, ticker: str):
+def replay_saved_fold(market):
+    """Replay archived daily signals using the original strategy and open positions."""
+    import pandas as pd
+    from backtesting import Backtest
+    from CV_ESN import PredictedSignalStrategy
+
+    columns = ["Open", "High", "Low", "Close", "Volume"]
+    required = set(columns + ["datetime", "signal_0_0"])
+    if not required.issubset(market):
+        raise ValueError(f"가격 또는 매매 신호 누락: {sorted(required - market.keys())}")
+    index = pd.to_datetime(market["datetime"], unit="ms")
+    if index.has_duplicates or not index.is_monotonic_increasing:
+        raise ValueError("가격 시점 중복 또는 순서 오류")
+    bars = pd.DataFrame({key: market[key] for key in columns}, index=index)
+    bars["Predicted_Signals"] = market["signal_0_0"]
+    if not bars["Predicted_Signals"].isin([-1, 0, 1]).all():
+        raise ValueError("알 수 없는 매매 신호")
+    return Backtest(
+        bars, PredictedSignalStrategy, cash=10000, commission=0.002,
+        exclusive_orders=False, trade_on_close=False, finalize_trades=False,
+    ).run()
+
+
+def extract_fold_metrics(path: Path, ticker: str, *, replay_missing=False):
     data_sources = parse_document(path)
     market = next(
         (
@@ -114,8 +137,14 @@ def extract_fold_metrics(path: Path, ticker: str):
         model_return = (equity[-1] / equity[0] - 1.0) * 100.0
         max_drawdown = drawdown.min()
     else:
-        model_return = 0.0
-        max_drawdown = 0.0
+        if not replay_missing:
+            raise ValueError(f"자산 곡선 누락: {path}. 원본 실행 설정 확인 후 --replay-missing 사용")
+        stats = replay_saved_fold(market)
+        model_return = stats["Return [%]"]
+        max_drawdown = stats["Max. Drawdown [%]"]
+        closed = 0 if trades is None else len(trades["returns"])
+        if stats["# Trades"] != closed:
+            raise ValueError(f"재계산 결과의 청산 건수가 다릅니다: {path}")
     buy_hold_return = (close[-1] / close[0] - 1.0) * 100.0
 
     trade_returns = (
@@ -149,9 +178,9 @@ def extract_fold_metrics(path: Path, ticker: str):
         "losses": losses,
         "win_rate_pct": percent(wins / len(trade_returns) * 100.0)
         if len(trade_returns)
-        else 0.0,
-        "best_trade_pct": percent(trade_returns.max()) if len(trade_returns) else 0.0,
-        "worst_trade_pct": percent(trade_returns.min()) if len(trade_returns) else 0.0,
+        else None,
+        "best_trade_pct": percent(trade_returns.max()) if len(trade_returns) else None,
+        "worst_trade_pct": percent(trade_returns.min()) if len(trade_returns) else None,
     }
 
 
@@ -252,6 +281,10 @@ def svg_bar_chart(path: Path, title: str, labels, series, colors, y_label: str):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results_dir", nargs="?", default="results")
+    parser.add_argument(
+        "--replay-missing", action="store_true",
+        help="자산 곡선이 없는 기존 일봉 HTML에 저장된 신호를 원래 매매 조건으로 재실행",
+    )
     args = parser.parse_args()
     results_dir = Path(args.results_dir).resolve()
 
@@ -264,7 +297,7 @@ def main():
         )
         if not html_files:
             continue
-        rows = [extract_fold_metrics(path, ticker_dir.name) for path in html_files]
+        rows = [extract_fold_metrics(path, ticker_dir.name, replay_missing=args.replay_missing) for path in html_files]
         write_csv(ticker_dir / "fold_metrics.csv", rows)
         summary = summarize(rows)
         summary["ticker"] = ticker_dir.name

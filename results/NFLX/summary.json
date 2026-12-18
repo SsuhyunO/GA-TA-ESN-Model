@@ -1,11 +1,11 @@
 {
   "fold_count": 5,
-  "mean_model_return_pct": 4.0889,
-  "std_model_return_pct": 21.3448,
+  "mean_model_return_pct": 4.2646,
+  "std_model_return_pct": 21.314,
   "mean_buy_hold_return_pct": 41.1035,
-  "mean_excess_return_pct": -37.0146,
-  "mean_max_drawdown_pct": -12.5426,
-  "positive_model_folds": 2,
+  "mean_excess_return_pct": -36.8389,
+  "mean_max_drawdown_pct": -13.2187,
+  "positive_model_folds": 3,
   "outperformed_buy_hold_folds": 1,
   "total_trades": 42,
   "ticker": "NFLX"
